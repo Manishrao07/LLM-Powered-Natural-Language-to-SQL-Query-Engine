@@ -1,0 +1,14 @@
+2026-03-26 23:24:43,806 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'Show top 5 customers by revenue'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT name, email, region, revenue FROM customers ORDER BY revenue DESC LIMIT 5
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'List all products'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT id, name, category, price, stock FROM products ORDER BY price DESC LIMIT 20
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'Show orders from last month'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT o.id, c.name AS customer, o.order_date, o.total_amount, o.status FROM orders o JOIN customers c ON o.customer_id 
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'Total sales by region'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT c.region, COUNT(o.id) AS total_orders, SUM(o.total_amount) AS total_revenue FROM customers c JOIN orders o ON c.i
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'Show pending orders'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT o.id, c.name AS customer, o.order_date, o.total_amount, o.status FROM orders o JOIN customers c ON o.customer_id 
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'Average order value by customer'
+2026-03-26 23:24:43,807 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT c.name, COUNT(o.id) AS order_count, AVG(o.total_amount) AS avg_order_value, SUM(o.total_amount) AS total_spent FR
+2026-03-26 23:25:23,319 | INFO     | demo_mode | [Demo Mode] Generating SQL locally for: 'show top 5 customers by revenue'
+2026-03-26 23:25:23,320 | INFO     | demo_mode | [Demo Mode] Generated SQL: SELECT name, email, region, revenue FROM customers ORDER BY revenue DESC LIMIT 5

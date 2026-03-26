@@ -1,0 +1,19 @@
+2026-03-26 23:12:35,617 | ERROR    | query_executor | Unexpected error during SQL generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-26 23:12:53,420 | ERROR    | query_executor | Unexpected error during SQL generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-26 23:13:09,122 | ERROR    | query_executor | Unexpected error during SQL generation: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-26 23:20:40,486 | ERROR    | query_executor | Quota exhausted during SQL generation: 🚫 **OpenAI quota exhausted or billing limit reached.**
+
+**What to do:**
+1. Check your usage at [platform.openai.com/usage](https://platform.openai.com/usage)
+2. Add billing credits at [platform.openai.com/settings/billing](https://platform.openai.com/settings/billing)
+3. Or generate a new API key at [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+4. Update `OPENAI_API_KEY` in your `.env` file and restart the app.
+2026-03-26 23:20:59,344 | ERROR    | query_executor | Quota exhausted during SQL generation: 🚫 **OpenAI quota exhausted or billing limit reached.**
+
+**What to do:**
+1. Check your usage at [platform.openai.com/usage](https://platform.openai.com/usage)
+2. Add billing credits at [platform.openai.com/settings/billing](https://platform.openai.com/settings/billing)
+3. Or generate a new API key at [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+4. Update `OPENAI_API_KEY` in your `.env` file and restart the app.
+2026-03-26 23:25:23,320 | INFO     | query_executor | DB attempt 1/3
+2026-03-26 23:25:26,335 | INFO     | query_executor | Pipeline complete — rows=5, attempts=1

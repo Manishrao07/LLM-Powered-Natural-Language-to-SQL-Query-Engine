@@ -1,0 +1,20 @@
+2026-03-26 23:19:53,712 | WARNING  | llm_provider | Rate limit hit — retry after 60.0s
+2026-03-26 23:19:53,712 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:00,404 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-3.5-turbo
+2026-03-26 23:20:02,013 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:02,014 | INFO     | llm_provider | 🔄 Trying fallback model: gpt-3.5-turbo
+2026-03-26 23:20:02,014 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-3.5-turbo
+2026-03-26 23:20:02,803 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:02,804 | WARNING  | llm_provider | Fallback 'gpt-3.5-turbo' also limited.
+2026-03-26 23:20:14,646 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-3.5-turbo
+2026-03-26 23:20:39,710 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:39,711 | INFO     | llm_provider | 🔄 Trying fallback model: gpt-3.5-turbo
+2026-03-26 23:20:39,711 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-3.5-turbo
+2026-03-26 23:20:40,486 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:40,486 | WARNING  | llm_provider | Fallback 'gpt-3.5-turbo' also limited.
+2026-03-26 23:20:54,786 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-4o-mini
+2026-03-26 23:20:59,020 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:59,020 | INFO     | llm_provider | 🔄 Trying fallback model: gpt-3.5-turbo
+2026-03-26 23:20:59,020 | INFO     | llm_provider | Creating OpenAI LLM — model: gpt-3.5-turbo
+2026-03-26 23:20:59,343 | ERROR    | llm_provider | Daily/billing quota exhausted.
+2026-03-26 23:20:59,344 | WARNING  | llm_provider | Fallback 'gpt-3.5-turbo' also limited.

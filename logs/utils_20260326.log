@@ -1,0 +1,2 @@
+2026-03-26 22:23:23,707 | WARNING  | utils | Safety check failed — Blocked keyword/pattern detected: `DROP` | query: DROP TABLE customers
+2026-03-26 23:12:04,032 | WARNING  | utils | Safety check failed — Blocked keyword/pattern detected: `DROP` | query: DROP TABLE customers

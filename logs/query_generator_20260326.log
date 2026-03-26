@@ -1,0 +1,24 @@
+2026-03-26 22:50:12,963 | INFO     | query_generator | QueryGenerator initialised with LangChain LCEL chains.
+2026-03-26 22:50:57,068 | INFO     | query_generator | Generating SQL for: 'Show top 5 customers by revenue'
+2026-03-26 22:51:53,517 | INFO     | query_generator | Generating SQL for: 'Show top 5 customers by revenue'
+2026-03-26 22:57:45,507 | INFO     | query_generator | QueryGenerator initialised with LangChain LCEL chains.
+2026-03-26 22:57:59,692 | INFO     | query_generator | Generating SQL for: 'show top 5 customers by revenue'
+2026-03-26 23:03:48,976 | INFO     | query_generator | QueryGenerator initialised with LangChain LCEL chains.
+2026-03-26 23:04:00,210 | INFO     | query_generator | Generating SQL for: 'show top 5 customers by revenue'
+2026-03-26 23:12:14,381 | INFO     | query_generator | QueryGenerator ready — model: gemini-1.5-flash
+2026-03-26 23:12:35,310 | INFO     | query_generator | Generating SQL for: 'show top 5 customers by revenue'
+2026-03-26 23:12:35,616 | ERROR    | query_generator | Non-quota error during invoke: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-26 23:12:47,444 | INFO     | query_generator | QueryGenerator ready — model: gemini-2.0-flash
+2026-03-26 23:12:52,953 | INFO     | query_generator | Generating SQL for: 'show top 5 customers by revenue'
+2026-03-26 23:12:53,171 | WARNING  | query_generator | 🚫 Daily quota exhausted for model 'gemini-2.0-flash'. Trying fallbacks…
+2026-03-26 23:12:53,172 | INFO     | query_generator | 🔄 Trying fallback model: gemini-1.5-flash
+2026-03-26 23:13:02,065 | INFO     | query_generator | QueryGenerator ready — model: gemini-1.5-pro
+2026-03-26 23:13:08,934 | INFO     | query_generator | Generating SQL for: 'show top 5 customers by revenue'
+2026-03-26 23:13:09,122 | ERROR    | query_generator | Non-quota error during invoke: Error calling model 'gemini-1.5-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-26 23:20:14,798 | INFO     | query_generator | QueryGenerator ready — provider=openai model=gpt-3.5-turbo
+2026-03-26 23:20:38,798 | INFO     | query_generator | Generating SQL for: 'show monthly revenue trend'
+2026-03-26 23:20:54,788 | INFO     | query_generator | QueryGenerator ready — provider=openai model=gpt-4o-mini
+2026-03-26 23:20:57,953 | INFO     | query_generator | Generating SQL for: 'show monthly revenue trend'
+2026-03-26 23:24:43,807 | WARNING  | query_generator | LLM init failed (LLM_PROVIDER=demo — using local Demo Mode (no API call).) — switching to Demo Mode.
+2026-03-26 23:24:58,376 | WARNING  | query_generator | LLM init failed (LLM_PROVIDER=demo — using local Demo Mode (no API call).) — switching to Demo Mode.
+2026-03-26 23:38:07,490 | WARNING  | query_generator | LLM init failed (LLM_PROVIDER=demo — using local Demo Mode (no API call).) — switching to Demo Mode.

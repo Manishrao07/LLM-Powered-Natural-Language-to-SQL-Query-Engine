@@ -1,0 +1,6 @@
+2026-03-26 23:12:35,631 | INFO     | ui | Query processed in 0.34s — success=False rows=0 error_type=other
+2026-03-26 23:12:53,422 | INFO     | ui | Query processed in 0.47s — success=False rows=0 error_type=other
+2026-03-26 23:13:09,124 | INFO     | ui | Query processed in 0.20s — success=False rows=0 error_type=other
+2026-03-26 23:20:40,497 | INFO     | ui | Query processed in 1.70s — success=False rows=0 error_type=quota_exhausted
+2026-03-26 23:20:59,350 | INFO     | ui | Query processed in 1.40s — success=False rows=0 error_type=quota_exhausted
+2026-03-26 23:25:26,336 | INFO     | ui | Query processed in 3.02s — success=True rows=5 error_type=

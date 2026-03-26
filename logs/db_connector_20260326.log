@@ -1,0 +1,12 @@
+2026-03-26 22:50:12,905 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 22:57:45,448 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:03:48,920 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:12:14,321 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:12:47,386 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:13:02,000 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:20:14,373 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:20:54,785 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:24:58,376 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
+2026-03-26 23:25:23,322 | INFO     | db_connector | Executing SQL: SELECT name, email, region, revenue FROM customers ORDER BY revenue DESC LIMIT 5
+2026-03-26 23:25:23,327 | INFO     | db_connector | Query returned 5 row(s).
+2026-03-26 23:38:07,490 | INFO     | db_connector | ✅ Connected to MySQL — root@localhost:3306/nl2sql_db
